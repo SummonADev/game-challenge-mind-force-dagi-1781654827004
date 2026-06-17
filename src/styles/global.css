@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ff3e00;
+  --color-secondary: #1a1a1a;
+  --color-accent: #00ff00;
+  --color-failure: #ff0000;
+}
+
+body {
+  background-color: #050505;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.grid-container {
+  display: grid;
+  gap: 8px;
+  margin: 0 auto;
+}
+
+@keyframes pulse-red {
+  0%, 100% { background-color: rgba(255, 0, 0, 0.1); }
+  50% { background-color: rgba(255, 0, 0, 0.3); }
+}
+
+.animate-pulse-red {
+  animation: pulse-red 2s infinite;
+}
